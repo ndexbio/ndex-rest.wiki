@@ -1,6 +1,4 @@
-#### Install Java 1.7 
-
-Check the installed version of Java
+First of all, check the installed version of Java
 
 ````
 > java --version
