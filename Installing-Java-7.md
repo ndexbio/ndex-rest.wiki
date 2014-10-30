@@ -1,4 +1,5 @@
-First of all, check the installed version of Java
+## Install Java 7 Release 1.7
+First of all, check the installed version of Java:
 
 >````
 java --version
@@ -8,7 +9,8 @@ The first line of the response should be:
 `````
 java version "1.7.0_nn"
 ````
-where nn is any release number. If 1.7 is not already installed, obtain the 1.7 release of Java 7 and install it.
+where nn is any release number. 
+**If 1.7 is not already installed, obtain the 1.7 release of Java 7 and install it**.
 
 ## Ubuntu & Debian Systems
 To install Oracle Java 7 on Ubuntu systems, it is necessary to specify the code name for the Ubuntu version: https://wiki.ubuntu.com/Releases
