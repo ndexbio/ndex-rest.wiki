@@ -46,8 +46,11 @@ To distinguish between these scenarios, use the TOP command... if Tomcat is runn
 Before restarting Tomcat, make sure to kill any processes that are still active (see STEP 3)
 Once the grep tomcat command returns an empty message, you can restart Tomcat with the following command:
 >````
-sudo service tomcat start
+sudo service tomcat7 start
 ````
+If you are unable to restart Tomcat, proceed to STEP 5.
+
+### STEP 5 - Call Jing!!!
 
 
 
