@@ -9,4 +9,5 @@
 * [Tomcat 7 installation Instructions](https://github.com/ndexbio/ndex-rest/wiki/Tomcat-7-installation-instructions)
 * [Server Monitoring System](https://github.com/ndexbio/ndex-rest/wiki/Server-monitoring-system)
 * [Server First Aid](https://github.com/ndexbio/ndex-rest/wiki/Server-First-Aid)
+* [Developers: Tomcat 7 and Eclipse](https://github.com/ndexbio/ndex-rest/wiki/Developers:-Tomcat-7-and-Eclipse)
 
