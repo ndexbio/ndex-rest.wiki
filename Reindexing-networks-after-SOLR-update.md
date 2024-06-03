@@ -82,4 +82,6 @@ systemctl start ndex-tomcat
 
 ### Additional Notes
 
-- Monitor the log files (`/tmp/ndexsolr.out` and `/tmp/ndexsolr.err`) for any potential errors during the reindexing process.
+- Monitor the log files (`/tmp/ndexsolr.out` and `/tmp/ndexsolr.err`) for any potential errors during the reindexing process. 
+
+The last line in `/tmp/ndexsolr.out` should be `` INFO org.ndexbio.common.solr.SolrIndexBuilder -- Index rebuild process finished.``, and `/tmp/ndexsolr.err` should have no error messages.
