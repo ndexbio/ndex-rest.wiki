@@ -59,7 +59,7 @@ rm -r ndex-groups
 After stopping the services, start the NDEx Solr service alone with specified heapsize.
 
 ```bash
-/opt/ndex/solr/bin/solr start -m 100g
+/opt/ndex/solr/bin/solr start -m 60g
 ```
 
 5. Run the Solr Index Builder (as ndex user: ``sudo -u ndex /bin/bash``
@@ -67,7 +67,7 @@ After stopping the services, start the NDEx Solr service alone with specified he
 Navigate to the appropriate directory to set the configuration path. Then execute the SolrIndexBuilder command to start reindexing. This process will take a while, so it is recommended to use nohup.
 
 ```bash
-cd tomcat/webapps/ndexbio-rest/WEB-INF/
+cd /opt/ndex/tomcat/webapps/ndexbio-rest/WEB-INF/
 export ndexConfigurationPath=/opt/ndex/conf/ndex.properties
 nohup java -Xmx5g -classpath lib/*:../../../lib/* org.ndexbio.common.solr.SolrIndexBuilder  all  1>/tmp/ndexsolr.out 2>/tmp/ndexsolr.err &
 ```
