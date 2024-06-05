@@ -72,11 +72,13 @@ export ndexConfigurationPath=/opt/ndex/conf/ndex.properties
 nohup java -Xmx5g -classpath lib/*:../../../lib/* org.ndexbio.common.solr.SolrIndexBuilder  all  1>/tmp/ndexsolr.out 2>/tmp/ndexsolr.err &
 ```
 
-6. Restart NDEx Tomcat Service (as root user: ``sudo -u root /bin/bash``)
+6. Restart solr and NDEx Tomcat Service (as root user: ``sudo -u root /bin/bash``)
 
 Once the reindexing is complete, restart the NDEx Tomcat service:
 
 ```bash
+/opt/ndex/solr/bin/solr stop
+systemctl start ndex-solr
 systemctl start ndex-tomcat
 ```
 
