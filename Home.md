@@ -4,6 +4,7 @@
 ***
 ### Table of contents
 
+* [Installing Tomcat 10](https://github.com/ndexbio/ndex-rest/wiki/Installing-Tomcat-10)
 
 
 ### Old Table of contents
