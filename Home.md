@@ -5,7 +5,7 @@
 ### Table of contents
 
 * [Installing Tomcat 10](https://github.com/ndexbio/ndex-rest/wiki/Installing-Tomcat-10)
-
+* [Reindexing networks after SOLR update](https://github.com/ndexbio/ndex-rest/wiki/Reindexing-networks-after-SOLR-update)
 
 ### Old Table of contents
 
