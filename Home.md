@@ -7,7 +7,7 @@
 * [Installing Tomcat 10](https://github.com/ndexbio/ndex-rest/wiki/Installing-Tomcat-10)
 * [Reindexing networks after SOLR update](https://github.com/ndexbio/ndex-rest/wiki/Reindexing-networks-after-SOLR-update)
 
-### Old Table of contents
+### Old
 
 * [Installing Java 7](https://github.com/ndexbio/ndex-rest/wiki/Installing-Java-7)
 * [Tomcat 7 installation Instructions](https://github.com/ndexbio/ndex-rest/wiki/Tomcat-7-installation-instructions)
