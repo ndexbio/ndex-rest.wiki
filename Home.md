@@ -2,8 +2,11 @@
 **!!! The documentation in this wiki is for internal/developers use only !!!**
 
 ***
-
 ### Table of contents
+
+
+
+### Old Table of contents
 
 * [Installing Java 7](https://github.com/ndexbio/ndex-rest/wiki/Installing-Java-7)
 * [Tomcat 7 installation Instructions](https://github.com/ndexbio/ndex-rest/wiki/Tomcat-7-installation-instructions)
