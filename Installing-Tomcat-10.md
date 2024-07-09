@@ -14,6 +14,8 @@ cd /opt/ndex
 wget https://dlcdn.apache.org/tomcat/tomcat-10/v10.1.25/bin/apache-tomcat-10.1.25.tar.gz
 ```
 
+**NOTE:** URL above most likely will change, check at https://tomcat.apache.org/download-10.cgi
+
 # Step 2 Verify downloaded file
 
 Verify the downloaded file against sha512 by running this command 
