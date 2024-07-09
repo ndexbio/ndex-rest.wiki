@@ -35,3 +35,41 @@ Still as user `ndex` create the following symlink (if updating live system this 
 cd /opt/ndex
 ln -s apache-tomcat-10.1.25 tomcat
 ```
+
+# Step 4 update tomcat config
+
+Update the `server.xml` configuration
+
+Edit `/opt/ndex/tomcat/conf/server.xml` and do the following:
+
+#### Comment out ajp connector
+
+If not already done comment out AJP connector wrapping in `<!--` and `-->` like below
+
+```bash
+<!-- Define an AJP 1.3 Connector on port 8009 -->
+    <!--
+    <Connector port="8009" protocol="AJP/1.3" redirectPort="8443"  URIEncoding="UTF-8" 
+      maxPostSize="-1" connectionTimeout="400000" keepAliveTimeout="400000" 
+      maxConnections="150" executor="tomcatThreadPool"/>
+    -->
+```
+
+#### Update HTTP connector
+
+Change port to `8009`, remove `redirectPort="8443"`, add `maxPostSize="-1"`, and `maxConnections="150"` 
+like so
+
+```bash
+<Connector executor="tomcatThreadPool"
+               port="8009" protocol="HTTP/1.1"
+               connectionTimeout="400000"
+               keepAliveTimeout="400000"
+               compression="on"
+               compressionMinSize="2048"
+               maxPostSize="-1"
+               maxConnections="150"
+               noCompressionUserAgents="gozilla, traviata"
+               compressableMimeType="text/html,text/xml,application/json,application/x-javascript,text/javascript,text/x-javascript,text/x-json"/>
+```
+
