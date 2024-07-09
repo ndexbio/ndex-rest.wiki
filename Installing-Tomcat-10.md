@@ -23,7 +23,15 @@ Verify the downloaded file against sha512 by running this command
 shasum -a 512 apache-tomcat-10.1.25.tar.gz
 ```
 Compare above with (adjust filename to match):
+
 https://downloads.apache.org/tomcat/tomcat-10/v10.1.25/bin/apache-tomcat-10.1.25.tar.gz.sha512
 
-# Step 3 Adjust configuration
 
+# Step 3 Create symlink
+
+Still as user `ndex` create the following symlink (if updating live system this can be delayed, but anywhere `/opt/ndex/tomcat` is mentioned just go to `/opt/ndex/apache-tomcat-10.1.25` or whatever version downloaded)
+
+```bash
+cd /opt/ndex
+ln -s apache-tomcat-10.1.25 tomcat
+```
